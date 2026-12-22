@@ -17,7 +17,7 @@ This repository documents my development as a digital forensics and incident res
 - Indicators of compromise (IOCs) and incident reporting
 - Mobile and cloud forensics (as projects are added)
 
-## Suggested repository structure
+## Repository structure
 
 ```text
 Digital-Forensics-Portfolio/
@@ -28,10 +28,7 @@ Digital-Forensics-Portfolio/
 │       ├── report.pdf
 │       ├── screenshots/
 │       └── iocs.csv
-├── templates/
-│   └── investigation-report-template.md
-└── resources/
-    └── dataset-sources.md
+
 ```
 
 ## Investigation report format
