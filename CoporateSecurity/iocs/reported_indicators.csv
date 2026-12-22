@@ -1,0 +1,6 @@
+task,indicator_type,value,context,source_page,qualification
+Task 1,IP address,45.9.74.32,Remote endpoint; port 8888,"7, 9-11","Observed connection; threat intelligence association, not sample-confirmed"
+Task 1,filename,3435.dll,Referenced payload,7-11,Referenced in command line and memory; file not recovered
+Task 1,directory name,davwwwroot,Remote share directory,7-11,Referenced in command line and memory
+Task 2,CRC64,ED865AA6DFD756BF,fruit_apricot.jpg,19,Reported file hash; not identified as malicious
+Task 2,SHA-1,537fe19a560ba3578d2f9095dc2f591489ff2cde,Embedded PNG in samplePhone.jpg,20,Reported file hash; not identified as malicious

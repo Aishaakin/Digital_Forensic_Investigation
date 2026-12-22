@@ -1,0 +1,19 @@
+case,type,indicator,report_context
+Task 1,file,SANS SEC401.rar,Archive in Telegram downloads
+Task 1,file,SANS SEC401.pdf .cmd,Command script in archive
+Task 1,URL,http://172.18.35.10:8000/amanwhogetsnorest.jpg,Strings output; private IP
+Task 1,script,Eventlogs.ps1,Referenced in strings and PowerShell log
+Task 1,scheduled task,whoisthebaba,Task artefact
+Task 1,path,C:\Windows\Temp\run.bat,Sandbox task action
+Task 1,path,C:\Windows\Temp\run.ps1,Script in Windows Temp
+Task 1,path,C:\Users\Administrator\AppData\Local\Temp\BL4356.txt,Host scan results
+Task 2,path,c:\users\public\downloads\SysInternals.exe,First-stage downloader
+Task 2,MD5,d1a27b871a86c5371215f71885862cff,VirusTotal and ANY.RUN
+Task 2,SHA-1,fa1002b02fc5551e075ec44bb4ff9cc13d563dcf,Amcache and VirusTotal
+Task 2,SHA-256,72e6d1728a546c2f3ee32c063ed09fa6ba8c46ac33b0dd2e354087c1ad26ef48,VirusTotal
+Task 2,IP,192.168.15.10,Hosts-file mapping
+Task 2,domain,www.malware430.com,Hosts entry
+Task 2,domain,www.sysinternals.com,Legitimate name redirected in hosts file
+Task 2,path,c:\Windows\vmtoolsIO.exe,Second stage; sandbox
+Task 2,service,VMwareIOHelperService,Sandbox persistence
+Task 2,path,c:\Windows\Temp\Hex2Dec.zip,Reported by VirusTotal Code Insights
